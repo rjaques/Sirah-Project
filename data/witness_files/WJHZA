@@ -342,37 +342,41 @@ VAR_RHWXV05P127A VAR_STKXV01P592A حدثنا الحسين بن إسحاق ثنا
 PageV24P128
 
 # @SMJXV01P117A_BEG_WJHZA
-VAR_SMJXV01P117A VAR_DWNXV01P004A VAR_TMKXV01P023A VAR_TMSXV01P015A VAR_KHZXV01P034A VAR_MMUHV01P037A VAR_MMUHV01P037B VAR_HJRTV03P313A حدثنا محمد بن بشار قال حدثنا @TR2_WBJR@ وهب بن جرير قال حدثنا @TR1_JHZA@ أبي قال سمعت محمد بن إسحاق عن أبان بن صالح عن مجاهد عن جابر قال نهى رسول الله صلى الله عليه وسلم أن نستقبل القبلة ببول فرأيته قبل أن يقبض بعام يستقبلها. @SMJXV01P117A_END_WJHZA
+VAR_DWNXV01P004A VAR_TMKXV01P023A VAR_TMSXV01P015A VAR_KHZXV01P034A VAR_MMUHV01P037A VAR_MMUHV01P037B VAR_SYSTV01P108J VAR_HJRTV03P313A حدثنا محمد بن بشار قال حدثنا @TR2_WBJR@ وهب بن جرير قال حدثنا @TR1_JHZA@ أبي قال سمعت محمد بن إسحاق عن أبان بن صالح عن مجاهد عن جابر قال نهى رسول الله صلى الله عليه وسلم أن نستقبل القبلة ببول فرأيته قبل أن يقبض بعام يستقبلها. @SMJXV01P117A_END_WJHZA
 PageV01P117
 # @COMMENT: Passage not found in HSNX. The fragment discusses the rules of purity in facing the qiblah and an apparent contradiction in prohibitions. A similar passage with slightly different phrasing is also found in WSACD. Placement in fiqh section under prayer practices. @EC_01/27/23@
 
 # @DWNXV01P004A_BEG_WJHZA
-VAR_SMJXV01P117A VAR_DWNXV01P004A VAR_TMKXV01P023A VAR_TMSXV01P015A VAR_KHZXV01P034A VAR_MMUHV01P037A VAR_MMUHV01P037B VAR_HJRTV03P313A حدثنا محمد بن بشار حدثنا @TR2_WBJR@ وهب بن جرير حدثنا @TR1_JHZA@ أبي قال سمعت محمد بن إسحاق يحدث عن أبان بن صالح عن مجاهد عن جابر بن عبد الله قال نهى نبي الله صلى الله عليه وسلم أن نستقبل القبلة ببول فرأيته قبل أن يقبض بعام يستقبلها. @DWNXV01P004A_END_WJHZA
+VAR_SMJXV01P117A VAR_TMKXV01P023A VAR_TMSXV01P015A VAR_KHZXV01P034A VAR_MMUHV01P037A VAR_MMUHV01P037B VAR_SYSTV01P108J VAR_HJRTV03P313A حدثنا محمد بن بشار حدثنا @TR2_WBJR@ وهب بن جرير حدثنا @TR1_JHZA@ أبي قال سمعت محمد بن إسحاق يحدث عن أبان بن صالح عن مجاهد عن جابر بن عبد الله قال نهى نبي الله صلى الله عليه وسلم أن نستقبل القبلة ببول فرأيته قبل أن يقبض بعام يستقبلها. @DWNXV01P004A_END_WJHZA
 PageV01P004
 
 # @TMKXV01P023A_BEG_WJHZA
-VAR_SMJXV01P117A VAR_DWNXV01P004A VAR_TMKXV01P023A VAR_TMSXV01P015A VAR_KHZXV01P034A VAR_MMUHV01P037A VAR_MMUHV01P037B VAR_HJRTV03P313A حدثنا محمد بن بشار حدثنا @TR2_WBJR@ وهب بن جرير حدثنا @TR1_JHZA@ أبي عن محمد بن إسحاق عن أبان بن صالح عن مجاهد عن جابر قال نهى النبي صلى الله عليه وسلم أن نستقبل القبلة ببول فرأيته قبل أن يقبض بعام يستقبلها سألت محمدا عن هذا الحديث فقال رواه غير واحد عن محمد بن إسحاق قال أبو عيسى والحديث الأول حديث جابر عن أبي قتادة ليس بمحفوظ. @TMKXV01P023A_END_WJHZA
+VAR_SMJXV01P117A VAR_DWNXV01P004A VAR_TMSXV01P015A VAR_KHZXV01P034A VAR_MMUHV01P037A VAR_MMUHV01P037B VAR_SYSTV01P108J VAR_HJRTV03P313A حدثنا محمد بن بشار حدثنا @TR2_WBJR@ وهب بن جرير حدثنا @TR1_JHZA@ أبي عن محمد بن إسحاق عن أبان بن صالح عن مجاهد عن جابر قال نهى النبي صلى الله عليه وسلم أن نستقبل القبلة ببول فرأيته قبل أن يقبض بعام يستقبلها سألت محمدا عن هذا الحديث فقال رواه غير واحد عن محمد بن إسحاق قال أبو عيسى والحديث الأول حديث جابر عن أبي قتادة ليس بمحفوظ. @TMKXV01P023A_END_WJHZA
 PageV01P023
 
 # @TMSXV01P015A_BEG_WJHZA
-VAR_SMJXV01P117A VAR_DWNXV01P004A VAR_TMKXV01P023A VAR_TMSXV01P015A VAR_KHZXV01P034A VAR_MMUHV01P037A VAR_MMUHV01P037B VAR_HJRTV03P313A حدثنا محمد بن بشار ومحمد بن المثنى قالا حدثنا @TR2_WBJR@ وهب بن جرير قال حدثنا @TR1_JHZA@ أبي عن محمد بن إسحاق عن أبان بن صالح عن مجاهد عن جابر بن عبد الله قال نهى النبي صلى الله عليه وسلم أن نستقبل القبلة ببول فرأيته قبل أن يقبض بعام يستقبلها. @TMSXV01P015A_END_WJHZA
+VAR_SMJXV01P117A VAR_DWNXV01P004A VAR_TMKXV01P023A VAR_KHZXV01P034A VAR_MMUHV01P037A VAR_MMUHV01P037B VAR_SYSTV01P108J VAR_HJRTV03P313A حدثنا محمد بن بشار ومحمد بن المثنى قالا حدثنا @TR2_WBJR@ وهب بن جرير قال حدثنا @TR1_JHZA@ أبي عن محمد بن إسحاق عن أبان بن صالح عن مجاهد عن جابر بن عبد الله قال نهى النبي صلى الله عليه وسلم أن نستقبل القبلة ببول فرأيته قبل أن يقبض بعام يستقبلها. @TMSXV01P015A_END_WJHZA
 PageV01P015
 
 # @KHZXV01P034A_BEG_WJHZA
-VAR_SMJXV01P117A VAR_DWNXV01P004A VAR_TMKXV01P023A VAR_TMSXV01P015A VAR_KHZXV01P034A VAR_MMUHV01P037A VAR_MMUHV01P037B VAR_HJRTV03P313A ثنا محمد بن بشار ثنا @TR2_WBJR@ وهب يعني ابن جرير بن حازم حدثني @TR1_JHZA@ أبي قال سمعت محمد بن إسحاق يحدث عن أبان بن صالح عن مجاهد عن جابر بن عبد الله قال نهانا رسول الله صلى الله عليه وسلم أن نستقبل القبلة ببول فرأيته قبل أن يقبض بعام يستقبلها. @KHZXV01P034A_END_WJHZA
+VAR_SMJXV01P117A VAR_DWNXV01P004A VAR_TMKXV01P023A VAR_TMSXV01P015A VAR_MMUHV01P037A VAR_MMUHV01P037B VAR_SYSTV01P108J VAR_HJRTV03P313A ثنا محمد بن بشار ثنا @TR2_WBJR@ وهب يعني ابن جرير بن حازم حدثني @TR1_JHZA@ أبي قال سمعت محمد بن إسحاق يحدث عن أبان بن صالح عن مجاهد عن جابر بن عبد الله قال نهانا رسول الله صلى الله عليه وسلم أن نستقبل القبلة ببول فرأيته قبل أن يقبض بعام يستقبلها. @KHZXV01P034A_END_WJHZA
 PageV01P034
 
 # @MMUHV01P037A_BEG_WJHZA
-VAR_SMJXV01P117A VAR_DWNXV01P004A VAR_TMKXV01P023A VAR_TMSXV01P015A VAR_KHZXV01P034A VAR_MMUHV01P037A VAR_MMUHV01P037B VAR_HJRTV03P313A بيان النسخ أخبرني محمد بن إبراهيم بن علي الفارسي أخبرنا يحيى بن عبد الوهاب العبدي أخبرنا محمد بن أحمد بن محمد أخبرنا عبد الله بن محمد بن جعفر حدثني هيثم بن خلف الدوري حدثنا عبد الأعلى بن حماد النرسي حدثنا @TR2_WBJR@ وهب بن جرير حدثني @TR1_JHZA@ أبي سمعت محمد بن إسحاق عن أبان بن صالح عن مجاهد عن جابر قال نهى رسول الله صلى الله عليه وسلم أن يستقبل القبلة ببول فرأيته قبل أن يقبض بعام يستقبلها. @MMUHV01P037A_END_WJHZA
+VAR_SMJXV01P117A VAR_DWNXV01P004A VAR_TMKXV01P023A VAR_TMSXV01P015A VAR_KHZXV01P034A VAR_MMUHV01P037B VAR_SYSTV01P108J VAR_HJRTV03P313A بيان النسخ أخبرني محمد بن إبراهيم بن علي الفارسي أخبرنا يحيى بن عبد الوهاب العبدي أخبرنا محمد بن أحمد بن محمد أخبرنا عبد الله بن محمد بن جعفر حدثني هيثم بن خلف الدوري حدثنا عبد الأعلى بن حماد النرسي حدثنا @TR2_WBJR@ وهب بن جرير حدثني @TR1_JHZA@ أبي سمعت محمد بن إسحاق عن أبان بن صالح عن مجاهد عن جابر قال نهى رسول الله صلى الله عليه وسلم أن يستقبل القبلة ببول فرأيته قبل أن يقبض بعام يستقبلها. @MMUHV01P037A_END_WJHZA
 PageV01P037
 
 # @MMUHV01P037B_BEG_WJHZA
-VAR_SMJXV01P117A VAR_DWNXV01P004A VAR_TMKXV01P023A VAR_TMSXV01P015A VAR_KHZXV01P034A VAR_MMUHV01P037A VAR_MMUHV01P037B VAR_HJRTV03P313A أخبرنا أبو موسى الحافظ أخبرنا إسماعيل بن الفضل بن أحمد أخبرنا أبو طاهر الكاتب أخبرنا علي بن عمر بن أحمد حدثنا أبو بكر النيسابوري حدثنا أبو الأزهر حدثنا @TR2_YISI@ يعقوب بن إبراهيم بن سعد حدثنا أبو إسحاق حدثني أبان بن صالح عن مجاهد عن جابر قال كان رسول الله صلى الله عليه وسلم قد نهانا أن نستدبر القبلة أو نستقبلها بفروجنا إذا أهرقنا الماء ثم قد رأيته قبل موته بعام يبول مستقبل القبلة أخرجه أبو داود في كتابه عن محمد بن بشار بندار عن @TR2_WBJR@ وهب بن جرير بن حازم عن أبيه عن ابن إسحاق ورواه أبو عيسى الترمذي عن بندار وأبي موسى محمد بن المثنى كلاهما عن @TR2_WBJR@ وهب بن جرير عن @TR1_JHZA@ أبيه. @MMUHV01P037B_END_WJHZA
+VAR_SMJXV01P117A VAR_DWNXV01P004A VAR_TMKXV01P023A VAR_TMSXV01P015A VAR_KHZXV01P034A VAR_MMUHV01P037A VAR_SYSTV01P108J VAR_HJRTV03P313A أخبرنا أبو موسى الحافظ أخبرنا إسماعيل بن الفضل بن أحمد أخبرنا أبو طاهر الكاتب أخبرنا علي بن عمر بن أحمد حدثنا أبو بكر النيسابوري حدثنا أبو الأزهر حدثنا @TR2_YISI@ يعقوب بن إبراهيم بن سعد حدثنا أبو إسحاق حدثني أبان بن صالح عن مجاهد عن جابر قال كان رسول الله صلى الله عليه وسلم قد نهانا أن نستدبر القبلة أو نستقبلها بفروجنا إذا أهرقنا الماء ثم قد رأيته قبل موته بعام يبول مستقبل القبلة أخرجه أبو داود في كتابه عن محمد بن بشار بندار عن @TR2_WBJR@ وهب بن جرير بن حازم عن أبيه عن ابن إسحاق ورواه أبو عيسى الترمذي عن بندار وأبي موسى محمد بن المثنى كلاهما عن @TR2_WBJR@ وهب بن جرير عن @TR1_JHZA@ أبيه. @MMUHV01P037B_END_WJHZA
 PageV01P037
 # @COMMENT: The isnād appears to drop Ibrāhīm b. Saʿd. and to refer to Abū Isḥāq instead of Ibn Isḥāq.
 
+# @SYSTV01P108J_BEG_WJHZA
+VAR_SMJXV01P117A VAR_DWNXV01P004A VAR_TMKXV01P023A VAR_TMSXV01P015A VAR_KHZXV01P034A VAR_MMUHV01P037A VAR_MMUHV01P037B VAR_HJRTV03P313A حدثنا محمد بن بشار ومحمد بن المثنى قالا ثنا وهب بن جرير ثنا أبي عن محمد بن إسحاق عن أبان بن صالح عن مجاهد عن جابر بن عبد الله قال نهى النبي صلى الله عليه وسلم أن تستقبل القبلة ببول فرأيته قبل أن يقبض بعام يستقبلها. @SYSTV01P108J_END_WJHZA
+PageV01P108
+
 # @HJRTV03P313A_BEG_WJHZA
-VAR_SMJXV01P117A VAR_DWNXV01P004A VAR_TMKXV01P023A VAR_TMSXV01P015A VAR_KHZXV01P034A VAR_MMUHV01P037A VAR_MMUHV01P037B VAR_HJRTV03P313A حديث كان رسول الله صلى الله عليه وسلم قد نهانا أن نستدبر القبلة أو نستقبلها بفروجنا إذا أهرقنا الماء ثم قد رأيته قبل موته بعام يبول مستقبل القبلة خز في الطهارة عن بندار عن @TR2_WBJR@ وهب بن جرير عن @TR1_JHZA@ أبيه عن محمد بن إسحاق عن أبان بن صالح عنه بمعناه جا فيه عن أبي الأزهر أحمد بن الأزهر عن @TR2_YISI@ يعقوب يعني ابن إبراهيم بن سعد عن @TR1_SACD@ أبيه عن ابن إسحاق حدثني أبان به. @HJRTV03P313A_END_WJHZA
+VAR_SMJXV01P117A VAR_DWNXV01P004A VAR_TMKXV01P023A VAR_TMSXV01P015A VAR_KHZXV01P034A VAR_MMUHV01P037A VAR_MMUHV01P037B VAR_SYSTV01P108J حديث كان رسول الله صلى الله عليه وسلم قد نهانا أن نستدبر القبلة أو نستقبلها بفروجنا إذا أهرقنا الماء ثم قد رأيته قبل موته بعام يبول مستقبل القبلة خز في الطهارة عن بندار عن @TR2_WBJR@ وهب بن جرير عن @TR1_JHZA@ أبيه عن محمد بن إسحاق عن أبان بن صالح عنه بمعناه جا فيه عن أبي الأزهر أحمد بن الأزهر عن @TR2_YISI@ يعقوب يعني ابن إبراهيم بن سعد عن @TR1_SACD@ أبيه عن ابن إسحاق حدثني أبان به. @HJRTV03P313A_END_WJHZA
 PageV03P313
 
 # @TMKXV01P162A_BEG_WJHZA حدثنا محمد بن بشار حدثنا @TR2_WBJR@ وهب بن جرير حدثنا @TR1_JHZA@ أبي عن ابن إسحاق عن الزهري عن عمر بن عبد العزيز عن الربيع بن سبرة عن أبيه أن النبي صلى الله عليه وسلم نهى عن المتعة يوم الفتح. @TMKXV01P162A_END_WJHZA
