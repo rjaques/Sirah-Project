@@ -155,7 +155,7 @@ PageV02P570
 # @TMKXV01P163A_BEG_WASKA
 VAR_MNHSV01P079A VAR_MZSHV03P362A VAR_AAMZV02P111D حدثنا هناد حدثنا @TR1_ASKA@ عبدة عن محمد بن إسحاق عن يعقوب بن عتبة عن سليمان بن يسار عن أبي سعيد الخدري قال سمعت النبي صلى الله عليه وسلم نهى أن يجمع بين المرأة وعمتها وبين المرأة وخالتها. @TMKXV01P163A_END_WASKA
 PageV01P163
-# @Comment: TMKXV01P163A states: "سألت محمدا عن هذا الحديث فقال روى هذا الحديث بكير بن الأشج عن سليمان بن يسار عن عبد الملك بن يسار وهو أخوه عن أبي هريرة ورواه زيد بن أسلم عن أبي سعيد مرسلا."
+# @COMMENT: TMKXV01P163A states: "سألت محمدا عن هذا الحديث فقال روى هذا الحديث بكير بن الأشج عن سليمان بن يسار عن عبد الملك بن يسار وهو أخوه عن أبي هريرة ورواه زيد بن أسلم عن أبي سعيد مرسلا."
 # @COMMENT: Passage discusses marriage regulations between neices and nephews and aunts and uncles. Not found in HSNX. Similar passage also found in WASKA. Placement in fiqh section under marriage. @EC_01/13/23@
 
 # @MNHSV01P079A_BEG_WASKA
@@ -192,7 +192,7 @@ PageV40P390
 # @HBHXV40P390B_BEG_WASKA
 VAR_DHRSV05P459A VAR_THSMV01P514A VAR_BRKXV03P056A VAR_BRWXV24P396D VAR_HJRTV17P736A VAR_HJIIV09P327A حدثنا @TR1_ASKA@ عبدة بن سليمان قال حدثنا محمد بن إسحاق عن فاطمة بنت محمد عن عمرة PageV40P390 عن عائشة قالت ما علمنا بدفن رسول الله صلى الله عليه وسلم حتى سمعنا صوت المساحي من آخر الليل ليلة الأربعاء. @HBHXV40P390B_END_WASKA
 PageV40P391
-# @Comment: A similar passage is found in HSNXV02P664A but is phrased differently. Also see WSACD, WYSAU, WSFAB, WSASN, and WYBWS. Also note: A different version, more similar to the above, is witnessed by WZATB is found in BLJXV01P568C.
+# @COMMENT: A similar passage is found in HSNXV02P664A but is phrased differently. Also see WSACD, WYSAU, WSFAB, WSASN, and WYBWS. Also note: A different version, more similar to the above, is witnessed by WZATB is found in BLJXV01P568C.
 
 # @DHRSV05P459A_BEG_WASKA
 VAR_HBHXV40P390B VAR_THSMV01P514A VAR_BRKXV03P056A VAR_BRWXV24P396D VAR_HJRTV17P736A VAR_HJIIV09P327A حدثنا موسى قال ثنا أبو بكر بن أبي شيبة قال ثنا @TR1_ASKA@ عبدة بن سليمان عن محمد بن إسحاق عن فاطمة بنت محمد عن عمرة عن عائشة قالت ما علمنا بدفن رسول الله صلى الله عليه وسلم حتى سمعنا صوت المساحي من آخر الليل ليلة الأربعاء. @DHRSV05P459A_END_WASKA
@@ -263,6 +263,7 @@ VAR_HBHXV04P158A VAR_TDSHV09P270A VAR_KTHBV02P228B أخبرنا أبو المظ�
 والشمس تطلع آخر كل ليلة %~% حمراء يصبح لونها يتورد 
 تأبى فما تطلع لنا في رسلها %~% إلا معذبة وإلا تجلد
 قال وقال ابن المقرئ فقال النبي صلى الله عليه وسلم صدق. @TDSHV09P270B_END_WASKA
+PageV09P270
 
 # @KTHBV02P228B_BEG_WASKA
 VAR_HBHXV04P158A VAR_TDSHV09P270A VAR_TDSHV09P270B وقال الإمام أحمد حدثنا عبد الله بن محمد هو أبو بكر بن أبي شيبة حدثنا @TR1_ASKA@ عبدة بن سليمان عن محمد بن إسحاق عن يعقوب بن عتبة عن عكرمة عن ابن عباس أن رسول الله صلى الله عليه وسلم صدق أمية في شيء من شعره قال:
